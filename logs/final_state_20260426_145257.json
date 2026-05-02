@@ -1,0 +1,54 @@
+{
+  "total_ticks": 2560,
+  "final_population": 479,
+  "cumulative_deaths": 45850,
+  "cumulative_kills": 1522,
+  "cumulative_matings": 3773,
+  "deaths_by_cause": {
+    "starvation": 38959,
+    "old_age": 5308,
+    "eaten": 0,
+    "cannibalized": 1522,
+    "disease": 0,
+    "radiation": 0,
+    "toxin": 61
+  },
+  "best_organism": {
+    "id": 46264,
+    "energy": 886.56,
+    "age": 3,
+    "generation": 262,
+    "species_id": 0,
+    "kills": 0,
+    "genes": {
+      "speed": 1.2482,
+      "vision_radius": 23.8113,
+      "metabolism_rate": 0.3,
+      "reproduction_threshold": 43.1107,
+      "mutation_rate": 0.0077,
+      "lifespan_base": 810.2044,
+      "size": 2.3682,
+      "aggression": -0.6418,
+      "membrane_thickness": 1.007,
+      "toxicity": 0.514,
+      "fertility": 2.0,
+      "heat_tolerance": 0.4376
+    },
+    "mutation_load": 263
+  },
+  "species_count": 64,
+  "final_avg_genes": {
+    "speed": 1.3526,
+    "vision_radius": 58.3921,
+    "metabolism_rate": 0.4126,
+    "reproduction_threshold": 32.2642,
+    "mutation_rate": 0.0352,
+    "lifespan_base": 911.5594,
+    "size": 2.4998,
+    "aggression": -0.4484,
+    "membrane_thickness": 0.6597,
+    "toxicity": 0.484,
+    "fertility": 1.8791,
+    "heat_tolerance": 0.4774
+  }
+}
